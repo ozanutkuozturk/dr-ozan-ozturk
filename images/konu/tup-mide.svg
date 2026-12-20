@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="Tüp mide ameliyatı: midenin çıkarılan bölümü ve kalan tüp mide, şematik çizim"><title>Tüp mide ameliyatı: midenin çıkarılan bölümü ve kalan tüp mide, şematik çizim</title><style>
+.l{font:600 16px Inter,Arial,Helvetica,sans-serif;fill:#1e3a6e}
+.s{font:400 14px Inter,Arial,Helvetica,sans-serif;fill:#475569}
+.t{font:700 18px Inter,Arial,Helvetica,sans-serif;fill:#1e3a6e}
+.ln{stroke:#475569;stroke-width:1.4;fill:none}
+.dot{fill:#1e3a6e}
+</style><rect width="800" height="460" rx="16" fill="#f8fafc"/>
+<path d="M345,0 L348,108" stroke="#f0b9a6" stroke-width="32" fill="none" stroke-linecap="round"/>
+<path d="M560,325 C625,325 655,345 660,400 L662,460" stroke="#f0b9a6" stroke-width="40" fill="none" stroke-linecap="round"/>
+<path d="M330,105 C280,40 190,70 195,170 C200,280 250,400 380,410 C460,415 530,380 565,350 L565,300 C520,305 470,300 445,270 C420,240 395,170 365,110 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M332,105 C348,200 375,290 430,330 C470,355 520,352 565,350 L565,300 C520,305 470,300 445,270 C420,240 395,170 365,110 Z" fill="#f4b6b0" stroke="#b45c5c" stroke-width="2"/>
+<path d="M332,105 C348,200 375,290 430,330 C470,355 520,352 565,350" stroke="#2563eb" stroke-width="3" fill="none" stroke-dasharray="4 5"/>
+<text x="285" y="260" class="s" text-anchor="middle">Çıkarılan bölüm</text><circle cx="350" cy="45" r="3.5" class="dot"/><path class="ln" d="M350,45 L414,45"/><text x="420" y="50" class="l" text-anchor="start">Yemek borusu</text><circle cx="505" cy="330" r="3.5" class="dot"/><path class="ln" d="M505,330 L594,245"/><text x="600" y="250" class="l" text-anchor="start">Kalan tüp mide</text><circle cx="388" cy="270" r="3.5" class="dot"/><path class="ln" d="M388,270 L166.0,415"/><text x="160" y="420" class="l" text-anchor="end">Zımba hattı</text><circle cx="662" cy="420" r="3.5" class="dot"/><path class="ln" d="M662,420 L646.0,440"/><text x="640" y="445" class="l" text-anchor="end">Onikiparmak bağırsağı</text></svg>

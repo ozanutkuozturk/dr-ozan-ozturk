@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="Pilonidal sinüs: kalça arası çizgide sinüs ağzı ve deri altındaki kıl içeren boşluk, şematik kesit çizimi"><title>Pilonidal sinüs: kalça arası çizgide sinüs ağzı ve deri altındaki kıl içeren boşluk, şematik kesit çizimi</title><style>
+.l{font:600 16px Inter,Arial,Helvetica,sans-serif;fill:#1e3a6e}
+.s{font:400 14px Inter,Arial,Helvetica,sans-serif;fill:#475569}
+.t{font:700 18px Inter,Arial,Helvetica,sans-serif;fill:#1e3a6e}
+.ln{stroke:#475569;stroke-width:1.4;fill:none}
+.dot{fill:#1e3a6e}
+</style><rect width="800" height="460" rx="16" fill="#f8fafc"/>
+<path d="M0,140 C110,50 280,45 355,140 C378,170 390,205 400,212 C410,205 422,170 445,140 C520,45 690,50 800,140 L800,460 L0,460 Z" fill="#fef3c7"/>
+<path d="M0,140 C110,50 280,45 355,140 C378,170 390,205 400,212 C410,205 422,170 445,140 C520,45 690,50 800,140" stroke="#f2c9b5" stroke-width="16" fill="none"/>
+<ellipse cx="400" cy="400" rx="150" ry="38" fill="#efe6d2" stroke="#b9a77f" stroke-width="2"/>
+<path d="M400,214 L405,240" stroke="#b45c5c" stroke-width="6" stroke-linecap="round"/>
+<path d="M470,250 C500,215 515,170 508,128" stroke="#b45c5c" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse cx="428" cy="262" rx="72" ry="30" fill="#f6d0c4" stroke="#b45c5c" stroke-width="2"/>
+<path d="M380,262 C400,250 425,258 450,250" stroke="#3f3f46" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M395,275 C420,268 440,280 470,268" stroke="#3f3f46" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M410,250 C430,245 450,262 480,255" stroke="#3f3f46" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M400,214 C398,190 404,175 396,158" stroke="#3f3f46" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M405,215 C410,195 418,185 414,170" stroke="#3f3f46" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<circle cx="400" cy="210" r="5" fill="#7f2f2a"/><circle cx="507" cy="124" r="5" fill="#7f2f2a"/>
+<circle cx="400" cy="205" r="3.5" class="dot"/><path class="ln" d="M400,205 L336.0,55"/><text x="330" y="60" class="l" text-anchor="end">Kalça arası çizgi ve sinüs ağzı</text><circle cx="507" cy="124" r="3.5" class="dot"/><path class="ln" d="M507,124 L594,105"/><text x="600" y="110" class="l" text-anchor="start">İkincil ağız</text><circle cx="470" cy="268" r="3.5" class="dot"/><path class="ln" d="M470,268 L594,295"/><text x="600" y="300" class="l" text-anchor="start">Sinüs içindeki kıllar</text><circle cx="362" cy="270" r="3.5" class="dot"/><path class="ln" d="M362,270 L156.0,295"/><text x="150" y="300" class="l" text-anchor="end">Sinüs boşluğu</text><text x="160" y="220" class="s" text-anchor="middle">Yağ dokusu</text><text x="400" y="405" class="s" text-anchor="middle">Kuyruk sokumu kemiği</text></svg>
